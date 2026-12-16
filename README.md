@@ -1,15 +1,15 @@
-# Projet scientifique
+﻿# Projet scientifique
 
 ## Description
 Exemple de gestion de données scientifiques avec Git et GitHub.
 
 ## Données
 Le fichier donnees.csv contient les températures de quatre villes :
-- Annaba : 22
-- Alger : 25
-- Oran : 27
-- Constantine : 20
-
+Ville,Temperature
+Constantine,18
+Skikda,23
+Setif,15
+Batna,14
 ## Outils utilisés
 - Python
 - Git
@@ -17,3 +17,5 @@ Le fichier donnees.csv contient les températures de quatre villes :
 
 ## Objectif
 Apprendre à créer, modifier, versionner et partager des données scientifiques.
+## Auteur
+Mayatasnime Yezza
